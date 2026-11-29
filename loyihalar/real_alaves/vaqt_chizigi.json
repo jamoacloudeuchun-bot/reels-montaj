@@ -1,0 +1,150 @@
+{
+ "izoh": "Real 1:2 Alaves: Whisper so'z vaqtlari; SFX faqat grafikaga.",
+ "hodisalar": [
+  {
+   "t": 0.05,
+   "grafika": "zarba (xato)",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 0.85,
+   "grafika": "zarba (xato)",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 1.65,
+   "grafika": "zarba (xato)",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 1.8,
+   "grafika": "to'p tirgakka tegadi",
+   "sfx": "hit_2"
+  },
+  {
+   "t": 4.95,
+   "grafika": "tablo 1:2",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 6.95,
+   "grafika": "To'pchi paydo bo'ladi",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 11.65,
+   "grafika": "to'p",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 11.9,
+   "grafika": "to'p",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 12.15,
+   "grafika": "to'p",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 13.3,
+   "grafika": "zarba (xato)",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 14.4,
+   "grafika": "zarba (xato)",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 14.9,
+   "grafika": "24 zarba to'ri",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 16.9,
+   "grafika": "23 ta xato belgisi",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 17.25,
+   "grafika": "Mbappe zarbasi",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 17.82,
+   "grafika": "gol: to'r",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 19.5,
+   "grafika": "tablo",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 21.95,
+   "grafika": "Alaves zarbasi",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 22.5,
+   "grafika": "gol 0:1",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 25.55,
+   "grafika": "Alaves zarbasi",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 26.1,
+   "grafika": "gol 0:2",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 29.45,
+   "grafika": "VAR monitori",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 31.35,
+   "grafika": "penalti bekor",
+   "sfx": "hit_2"
+  },
+  {
+   "t": 33.6,
+   "grafika": "sariq",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 34.0,
+   "grafika": "sariq",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 34.4,
+   "grafika": "qizil",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 36.75,
+   "grafika": "seriya",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 38.55,
+   "grafika": "seriya uzildi",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 39.4,
+   "grafika": "3-o'rin",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 41.3,
+   "grafika": "savol belgisi",
+   "sfx": "pop_4"
+  }
+ ]
+}

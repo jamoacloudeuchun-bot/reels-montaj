@@ -1,0 +1,387 @@
+[
+ {
+  "matn": "24 ta zarba",
+  "a": 0.05,
+  "b": 1.5,
+  "sozlar": [
+   0.05,
+   0.38,
+   0.9
+  ]
+ },
+ {
+  "matn": "o‘z uyida va",
+  "a": 1.5,
+  "b": 2.275,
+  "sozlar": [
+   1.5,
+   1.56,
+   2.14
+  ]
+ },
+ {
+  "matn": "baribir mag‘lubiyat!",
+  "a": 2.275,
+  "b": 3.575,
+  "sozlar": [
+   2.4,
+   2.88
+  ]
+ },
+ {
+  "matn": "Real Madrid Alavesga",
+  "a": 3.575,
+  "b": 5.875,
+  "sozlar": [
+   3.6,
+   3.98,
+   4.22
+  ]
+ },
+ {
+  "matn": "1:2 hisobida yutqazdi.",
+  "a": 5.875,
+  "b": 6.95,
+  "sozlar": [
+   5.875,
+   5.98,
+   6.46
+  ]
+ },
+ {
+  "matn": "Salom!",
+  "a": 6.95,
+  "b": 7.675,
+  "sozlar": [
+   7.02
+  ]
+ },
+ {
+  "matn": "Keling Realning Alavesga mag‘lubiyati",
+  "a": 7.675,
+  "b": 9.7,
+  "sozlar": [
+   7.675,
+   7.82,
+   8.34,
+   8.92
+  ]
+ },
+ {
+  "matn": "haqida gaplashamiz.",
+  "a": 9.7,
+  "b": 10.45,
+  "sozlar": [
+   9.7,
+   9.74
+  ]
+ },
+ {
+  "matn": "Bernabeuda nima bo‘ldi?",
+  "a": 10.45,
+  "b": 11.875,
+  "sozlar": [
+   10.45,
+   11.06,
+   11.3
+  ]
+ },
+ {
+  "matn": "Uchta sabab.",
+  "a": 11.875,
+  "b": 12.475,
+  "sozlar": [
+   11.875,
+   12.06
+  ]
+ },
+ {
+  "matn": "Birinchi",
+  "a": 12.475,
+  "b": 13.275,
+  "sozlar": [
+   12.52
+  ]
+ },
+ {
+  "matn": "imkoniyatlar boy berildi.",
+  "a": 13.275,
+  "b": 14.55,
+  "sozlar": [
+   13.275,
+   13.94,
+   14.14
+  ]
+ },
+ {
+  "matn": "Madrid 24 marta",
+  "a": 14.55,
+  "b": 16.1,
+  "sozlar": [
+   14.62,
+   14.94,
+   15.42
+  ]
+ },
+ {
+  "matn": "zarba berdi",
+  "a": 16.1,
+  "b": 16.875,
+  "sozlar": [
+   16.14,
+   16.42
+  ]
+ },
+ {
+  "matn": "ammo faqat bitta",
+  "a": 16.875,
+  "b": 17.825,
+  "sozlar": [
+   16.875,
+   17.04,
+   17.5
+  ]
+ },
+ {
+  "matn": "gol urdi Mbappe.",
+  "a": 17.825,
+  "b": 18.8,
+  "sozlar": [
+   17.84,
+   17.98,
+   18.32
+  ]
+ },
+ {
+  "matn": "Ikkinchi",
+  "a": 18.8,
+  "b": 19.625,
+  "sozlar": [
+   18.8
+  ]
+ },
+ {
+  "matn": "Alaves kam imkoniyatni",
+  "a": 19.625,
+  "b": 20.975,
+  "sozlar": [
+   19.625,
+   19.82,
+   20.32
+  ]
+ },
+ {
+  "matn": "gollarga aylantirdi.",
+  "a": 20.975,
+  "b": 22.15,
+  "sozlar": [
+   20.98,
+   21.48
+  ]
+ },
+ {
+  "matn": "Toni Martines birinchi",
+  "a": 22.15,
+  "b": 23.375,
+  "sozlar": [
+   22.15,
+   22.38,
+   22.72
+  ]
+ },
+ {
+  "matn": "taymda",
+  "a": 23.375,
+  "b": 23.825,
+  "sozlar": [
+   23.375
+  ]
+ },
+ {
+  "matn": "Anxel Peres esa",
+  "a": 23.825,
+  "b": 24.85,
+  "sozlar": [
+   23.825,
+   23.96,
+   24.321
+  ]
+ },
+ {
+  "matn": "60-daqiqadan keyin gol",
+  "a": 24.85,
+  "b": 26.22,
+  "sozlar": [
+   24.85,
+   25.78,
+   26.08
+  ]
+ },
+ {
+  "matn": "urdi. Uchinchi",
+  "a": 26.22,
+  "b": 27.275,
+  "sozlar": [
+   26.22,
+   26.56
+  ]
+ },
+ {
+  "matn": "so‘nggi daqiqalar.",
+  "a": 27.275,
+  "b": 27.95,
+  "sozlar": [
+   27.275,
+   27.64
+  ]
+ },
+ {
+  "matn": "86-daqiqada penalti berildi",
+  "a": 27.95,
+  "b": 30.625,
+  "sozlar": [
+   28.04,
+   29.54,
+   30.06
+  ]
+ },
+ {
+  "matn": "lekin VAR uni",
+  "a": 30.625,
+  "b": 31.275,
+  "sozlar": [
+   30.625,
+   30.82,
+   31.06
+  ]
+ },
+ {
+  "matn": "bekor qildi.",
+  "a": 31.275,
+  "b": 32.0,
+  "sozlar": [
+   31.44,
+   31.75
+  ]
+ },
+ {
+  "matn": "Bellingem simulyatsiya",
+  "a": 32.0,
+  "b": 33.525,
+  "sozlar": [
+   32.08,
+   32.68
+  ]
+ },
+ {
+  "matn": "uchun ikkinchi sariq",
+  "a": 33.525,
+  "b": 34.45,
+  "sozlar": [
+   33.525,
+   33.64,
+   34.04
+  ]
+ },
+ {
+  "matn": "kartochka olib",
+  "a": 34.45,
+  "b": 34.775,
+  "sozlar": [
+   34.45,
+   34.76
+  ]
+ },
+ {
+  "matn": "maydonni tark etdi.",
+  "a": 34.775,
+  "b": 36.05,
+  "sozlar": [
+   35.0,
+   35.58,
+   35.88
+  ]
+ },
+ {
+  "matn": "Natija",
+  "a": 36.05,
+  "b": 36.575,
+  "sozlar": [
+   36.18
+  ]
+ },
+ {
+  "matn": "10 o‘yinlik g‘alaba",
+  "a": 36.575,
+  "b": 38.06,
+  "sozlar": [
+   36.8,
+   37.12,
+   37.672
+  ]
+ },
+ {
+  "matn": "seriyasi uzildi.",
+  "a": 38.06,
+  "b": 39.25,
+  "sozlar": [
+   38.06,
+   38.56
+  ]
+ },
+ {
+  "matn": "Madrid uchinchi o‘ringa",
+  "a": 39.25,
+  "b": 40.4,
+  "sozlar": [
+   39.25,
+   39.44,
+   40.02
+  ]
+ },
+ {
+  "matn": "tushdi.",
+  "a": 40.4,
+  "b": 40.85,
+  "sozlar": [
+   40.4
+  ]
+ },
+ {
+  "matn": "Sizningcha",
+  "a": 40.85,
+  "b": 41.525,
+  "sozlar": [
+   40.85
+  ]
+ },
+ {
+  "matn": "asosiy aybdor kim?",
+  "a": 41.525,
+  "b": 42.425,
+  "sozlar": [
+   41.525,
+   41.8,
+   42.26
+  ]
+ },
+ {
+  "matn": "Izohda yozing va",
+  "a": 42.425,
+  "b": 43.45,
+  "sozlar": [
+   42.56,
+   43.02,
+   43.26
+  ]
+ },
+ {
+  "matn": "do‘stingizga yuboring!",
+  "a": 43.45,
+  "b": 44.577,
+  "sozlar": [
+   43.46,
+   44.02
+  ]
+ }
+]

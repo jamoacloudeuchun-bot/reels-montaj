@@ -26,7 +26,7 @@ MAKS_SOZ, MAKS_HARF = 3, 20
 def norm(s):
     s = s.lower().replace("‘", "").replace("'", "").replace("’", "")
     s = s.replace("q", "k").replace("x", "h").replace("ng", "n")
-    return re.sub(r"[^a-z]", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)   # raqamlar ham (24, 86-daqiqada)
 
 
 def sozlar_vaqti():
@@ -91,6 +91,15 @@ if __name__ == "__main__":
         chiq.append({"matn": " ".join(x[0] for x in b).rstrip(",:"), "a": round(a, 3), "b": round(b[-1][2], 3),
                      # karaoke uchun so'z boshlari (Whisper, bo'lak boshi RMS bo'yicha tuzatilgan)
                      "sozlar": [round(max(a, x[1]), 3) for x in b]})
+    # juda qisqa bo'laklarni (< 0.3 s) keyingisiga qo'shish (ko'z o'qishga ulgurmaydi)
+    i = 0
+    while i < len(chiq) - 1:
+        if chiq[i + 1]["a"] - chiq[i]["a"] < 0.3:
+            chiq[i + 1] = {"matn": chiq[i]["matn"] + " " + chiq[i + 1]["matn"], "a": chiq[i]["a"],
+                           "b": chiq[i + 1]["b"], "sozlar": chiq[i]["sozlar"] + chiq[i + 1]["sozlar"]}
+            del chiq[i]
+        else:
+            i += 1
     for i in range(len(chiq) - 1):        # keyingi bo'lakkacha ushlab turish (0.4 s dan kichik oraliq)
         if chiq[i + 1]["a"] - chiq[i]["b"] < 0.4:
             chiq[i]["b"] = chiq[i + 1]["a"]
