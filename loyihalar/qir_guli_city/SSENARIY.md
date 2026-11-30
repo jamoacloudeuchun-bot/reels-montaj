@@ -2,7 +2,8 @@
 
 Brend (logodan): to'q yashil fon #002416 → #03331D, krem/oltin rang #F4ECD9 (logo matni).
 Foydalanuvchi bergan faktlar: pishiq g'ishtdan qurilgan; gazlashtirilgan; sotib olishning qulay usullari;
-xonadon sotib olganlar orasida 12 ta avtomobil o'ynaladi. Kompaniya nomi: "Migbult" (yozilishi tasdiqlanmagan).
+xonadon sotib olganlar orasida 12 ta avtomobil o'ynaladi. Nomlar (foydalanuvchi): majmua — "Qir Guli City" (3 ta alohida so'z), kompaniya — "Mig Build". Avtomobil: Onix (soni aytilmagan — ekranda soni yo'q).
+Logo: doim chap yuqori burchakda, safe zona ichida.
 
 ## Ovoz matni (129 so'z, tasdiq kutilmoqda)
 1. O‘z uyingiz bo‘lsa-yu, ustiga yangi avtomobil ham yutib olsangiz-chi? Bu — orzu emas, Qir Guli City'da haqiqat!
