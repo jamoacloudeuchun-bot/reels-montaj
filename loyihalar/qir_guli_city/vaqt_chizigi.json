@@ -1,0 +1,140 @@
+{
+ "izoh": "Qir Guli City: Whisper so'z vaqtlari; SFX faqat grafikaga. Signal (avtomobil) alohida: 46.65 s.",
+ "hodisalar": [
+  {
+   "t": 0.15,
+   "grafika": "uy+kalit",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 2.48,
+   "grafika": "avtomobil ikonka",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 7.55,
+   "grafika": "o'tish: 1-rasm",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 11.75,
+   "grafika": "o'tish: 2-rasm",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 15.35,
+   "grafika": "o'tish: 1-sabab",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 15.4,
+   "grafika": "1 nishon",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 16.0,
+   "grafika": "g'isht",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 17.6,
+   "grafika": "g'isht",
+   "sfx": "hit_2"
+  },
+  {
+   "t": 19.2,
+   "grafika": "g'isht",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 23.76,
+   "grafika": "uy chiroq",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 24.7,
+   "grafika": "o'tish: 2-sabab",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 24.75,
+   "grafika": "2 nishon",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 26.14,
+   "grafika": "gaz olov",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 30.32,
+   "grafika": "issiq to'lqin",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 32.55,
+   "grafika": "o'tish: 3-sabab",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 32.6,
+   "grafika": "3 nishon",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 34.82,
+   "grafika": "karta",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 35.0,
+   "grafika": "karta",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 35.18,
+   "grafika": "karta",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 37.75,
+   "grafika": "o'tish: ofis",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 40.95,
+   "grafika": "o'tish: sovg'a",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 43.6,
+   "grafika": "qopqoq ochiladi",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 44.3,
+   "grafika": "avtomobil",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 49.4,
+   "grafika": "o'tish: CTA",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 49.55,
+   "grafika": "logo",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 51.48,
+   "grafika": "telefon",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 52.5,
+   "grafika": "direkt",
+   "sfx": "pop_3"
+  }
+ ]
+}
