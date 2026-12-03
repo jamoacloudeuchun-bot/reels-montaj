@@ -110,7 +110,7 @@ def tv_hisob(w, chap, ong, hisob, daqiqa, rang_chap=(245, 245, 245), rang_ong=(3
     d.rounded_rectangle((W_ * 0.38, H_ * 0.12, W_ * 0.62, H_ * 0.88), radius=int(H_ * 0.16), fill=(36, 44, 74, 255))
     d.text((W_ / 2, H_ / 2), hisob, font=_f(QORA, H_ * 0.50), fill=OQ, anchor="mm")
     if daqiqa:
-        dw = W_ * 0.16
+        dw = max(W_ * 0.16, _f(QORA, H_ * 0.26).getlength(daqiqa) + W_ * 0.06)
         d.rounded_rectangle((W_ / 2 - dw / 2, H_ + 6 * n, W_ / 2 + dw / 2, H_ + w * n * 0.075), radius=int(H_ * 0.15),
                             fill=AKSENT)
         d.text((W_ / 2, H_ + 6 * n + (w * n * 0.075 - 6 * n) / 2), daqiqa, font=_f(QORA, H_ * 0.26),

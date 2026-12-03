@@ -45,7 +45,7 @@ SAHNALAR = [(0.0, V["salom"], "hook"), (V["salom"], V["sabab1"], "salom"), (V["s
             (V["natija"], V["cta"], "natija"), (V["cta"], DAVOMIYLIK, "cta")]
 OTISH = {"t_kamavinga", "t_jarima", "t_kontra", "natija"}     # shu sahnalar boshida diagonal o'tish
 
-TAXTA_W, TAXTA_CY = 600, 680
+TAXTA_W, TAXTA_CY = 560, 712
 
 # taktika sxemalari: (nuqtalar, yollar)  — 0..1 maydon koordinatasi, hujum yuqoriga
 SXEMA = {
@@ -109,7 +109,7 @@ def hisob_hozir(t):
 
 
 def fon(t, tur):
-    if tur in ("hook", "salom", "natija", "cta"):
+    if tur in ("salom", "natija", "cta"):          # hook: zarbalar darvozaga aniq tushishi uchun statik fon
         im, of = G.kamera(t, S)
         im = im.convert("RGBA")
         G.chaqnashlar(im, t, S, of)
@@ -121,13 +121,14 @@ def kadr(t):
     a, b, tur = sahna(t)
     im = fon(t, tur)
     if tur == "hook":
+        G.chaqnashlar(im, t, S)
         for x in HOOK_GOLLAR:
             z.chiz(im, t, x - 0.25, "gol", S, (540 + (HOOK_GOLLAR.index(x) - 1.5) * 160, 1250), dur=0.4)
         k = kirish(t, 0.05, b)
         if k:
             n = hisob_hozir(t)
             m = k[0] * A.urg_masshtab(t, [x + 0.3 for x in HOOK_GOLLAR])
-            qoy(im, G.tv_hisob(700 * S, "REAL SOCIEDAD", "REAL MADRID", f"0 : {n}", "", KOK_KIT, OQ_KIT), 540, 330, m, k[1])
+            qoy(im, G.tv_hisob(700 * S, "REAL SOCIEDAD", "REAL MADRID", f"0 : {n}", "", KOK_KIT, OQ_KIT), 540, 345, m, k[1])
     elif tur == "salom":
         qoy(im, G.tv_hisob(700 * S, "REAL SOCIEDAD", "REAL MADRID", "0 : 4", "", KOK_KIT, OQ_KIT), 540, 330)
         for i in range(3):
@@ -154,7 +155,7 @@ def kadr(t):
             hisob = {"t_kamavinga": "0 : 1", "t_jarima": None, "t_burchak": None, "t_kontra": "0 : 4"}[tur]
             if hisob and u > 0.75:
                 kk = kirish(t, start + dur * 0.75, b)
-                qoy(im, G.tv_hisob(560 * S, "RSO", "RMA", hisob, "", KOK_KIT, OQ_KIT), 540, 270, kk[0], kk[1])
+                qoy(im, G.tv_hisob(500 * S, "RSO", "RMA", hisob, "", KOK_KIT, OQ_KIT), 540, 310, kk[0], kk[1])
     elif tur == "natija":
         qoy(im, G.tv_hisob(700 * S, "REAL SOCIEDAD", "REAL MADRID", "0 : 4", "FINAL", KOK_KIT, OQ_KIT), 540, 330)
         k = kirish(t, V["uch_ochko"], b)

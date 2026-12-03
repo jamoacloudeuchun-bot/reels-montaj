@@ -1,0 +1,140 @@
+{
+ "izoh": "Real Sociedad 0:4 Real Madrid; SFX faqat grafikaga.",
+ "hodisalar": [
+  {
+   "t": 0.95,
+   "grafika": "zarba-gol",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 1.39,
+   "grafika": "gol",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 1.74,
+   "grafika": "gol",
+   "sfx": "hit_2"
+  },
+  {
+   "t": 2.09,
+   "grafika": "gol",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 2.44,
+   "grafika": "gol",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 5.65,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 8.1,
+   "grafika": "to'p",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 8.32,
+   "grafika": "to'p",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 8.54,
+   "grafika": "to'p",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 8.9,
+   "grafika": "1-taym panel",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 9.6,
+   "grafika": "bosim zarbasi",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 10.15,
+   "grafika": "bosim zarbasi",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 10.7,
+   "grafika": "bosim zarbasi",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 11.25,
+   "grafika": "bosim zarbasi",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 11.8,
+   "grafika": "bosim zarbasi",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 13.6,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 15.14,
+   "grafika": "gol (taxta)",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 16.05,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 18.91,
+   "grafika": "jarima goli",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 21.05,
+   "grafika": "burchak sxemasi",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 22.59,
+   "grafika": "bosh zarbasi goli",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 23.7,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 27.98,
+   "grafika": "uzun pas",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 28.82,
+   "grafika": "gol",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 29.95,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 33.34,
+   "grafika": "-3 karta",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 35.15,
+   "grafika": "savol",
+   "sfx": "pop_4"
+  }
+ ]
+}
