@@ -1,0 +1,175 @@
+{
+ "izoh": "Pagonlar: SFX faqat grafikaga.",
+ "hodisalar": [
+  {
+   "t": 0.05,
+   "grafika": "pagon",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 0.88,
+   "grafika": "pagon",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 1.64,
+   "grafika": "pagon",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 5.26,
+   "grafika": "kaskad",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 6.86,
+   "grafika": "ag'darilish safdor",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 7.27,
+   "grafika": "belgilar safdor",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 11.12,
+   "grafika": "ag'darilish kichik_serjant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 11.53,
+   "grafika": "belgilar kichik_serjant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 13.46,
+   "grafika": "ag'darilish serjant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 13.87,
+   "grafika": "belgilar serjant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 14.14,
+   "grafika": "ag'darilish katta_serjant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 14.55,
+   "grafika": "belgilar katta_serjant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 19.9,
+   "grafika": "ag'darilish leytenant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 20.31,
+   "grafika": "belgilar leytenant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 21.32,
+   "grafika": "ag'darilish katta_leytenant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 21.73,
+   "grafika": "belgilar katta_leytenant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 22.86,
+   "grafika": "ag'darilish kapitan",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 23.27,
+   "grafika": "belgilar kapitan",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 24.28,
+   "grafika": "ag'darilish mayor",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 24.69,
+   "grafika": "belgilar mayor",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 25.96,
+   "grafika": "taqqos",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 26.5,
+   "grafika": "mayor strelka",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 34.06,
+   "grafika": "ag'darilish podpolkovnik",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 34.47,
+   "grafika": "belgilar podpolkovnik",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 35.6,
+   "grafika": "ag'darilish polkovnik",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 36.01,
+   "grafika": "belgilar polkovnik",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 41.12,
+   "grafika": "ag'darilish general_mayor",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 41.53,
+   "grafika": "belgilar general_mayor",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 43.02,
+   "grafika": "ag'darilish general_leytenant",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 43.43,
+   "grafika": "belgilar general_leytenant",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 44.7,
+   "grafika": "ag'darilish general_polkovnik",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 45.11,
+   "grafika": "belgilar general_polkovnik",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 46.74,
+   "grafika": "yakun pagon",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 49.58,
+   "grafika": "qo'ng'iroq",
+   "sfx": "pop_6"
+  }
+ ]
+}

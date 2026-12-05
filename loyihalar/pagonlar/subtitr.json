@@ -1,0 +1,414 @@
+[
+ {
+  "matn": "Kimning unvoni katta",
+  "a": 0.05,
+  "b": 1.3,
+  "sozlar": [
+   0.05,
+   0.24,
+   0.88
+  ]
+ },
+ {
+  "matn": "buni pagoniga qarab",
+  "a": 1.3,
+  "b": 2.425,
+  "sozlar": [
+   1.38,
+   1.64,
+   2.28
+  ]
+ },
+ {
+  "matn": "bilib olasiz.",
+  "a": 2.425,
+  "b": 3.45,
+  "sozlar": [
+   2.6,
+   2.82
+  ]
+ },
+ {
+  "matn": "Qani unda boshladik!",
+  "a": 3.45,
+  "b": 4.6,
+  "sozlar": [
+   3.45,
+   3.49,
+   3.86
+  ]
+ },
+ {
+  "matn": "Hammasi bo‘lib 13",
+  "a": 4.6,
+  "b": 5.7,
+  "sozlar": [
+   4.6,
+   4.96,
+   5.26
+  ]
+ },
+ {
+  "matn": "ta pagon bor.",
+  "a": 5.7,
+  "b": 6.55,
+  "sozlar": [
+   5.7,
+   5.86,
+   6.12
+  ]
+ },
+ {
+  "matn": "Birinchisi safdor",
+  "a": 6.55,
+  "b": 7.85,
+  "sozlar": [
+   6.55,
+   7.02
+  ]
+ },
+ {
+  "matn": "pagoni bo‘m-bo‘sh.",
+  "a": 7.85,
+  "b": 9.15,
+  "sozlar": [
+   7.85,
+   8.22
+  ]
+ },
+ {
+  "matn": "Keyin serjantlar",
+  "a": 9.15,
+  "b": 9.975,
+  "sozlar": [
+   9.15,
+   9.34
+  ]
+ },
+ {
+  "matn": "chiziqlar paydo bo‘ladi.",
+  "a": 9.975,
+  "b": 11.225,
+  "sozlar": [
+   10.045,
+   10.58,
+   10.82
+  ]
+ },
+ {
+  "matn": "Kichik serjantda ikkita",
+  "a": 11.225,
+  "b": 12.675,
+  "sozlar": [
+   11.28,
+   11.6,
+   12.3
+  ]
+ },
+ {
+  "matn": "ingichka chiziq.",
+  "a": 12.675,
+  "b": 13.575,
+  "sozlar": [
+   12.675,
+   13.052
+  ]
+ },
+ {
+  "matn": "Serjant va katta",
+  "a": 13.575,
+  "b": 14.7,
+  "sozlar": [
+   13.62,
+   14.2,
+   14.3
+  ]
+ },
+ {
+  "matn": "serjantda chiziqlar soni",
+  "a": 14.7,
+  "b": 16.3,
+  "sozlar": [
+   14.7,
+   15.293,
+   15.82
+  ]
+ },
+ {
+  "matn": "va kengligi o‘zgaradi.",
+  "a": 16.3,
+  "b": 17.7,
+  "sozlar": [
+   16.3,
+   16.44,
+   17.12
+  ]
+ },
+ {
+  "matn": "Keyin ofitserlar yulduzlar",
+  "a": 17.7,
+  "b": 19.46,
+  "sozlar": [
+   17.7,
+   18.093,
+   18.94
+  ]
+ },
+ {
+  "matn": "boshlanadi.",
+  "a": 19.46,
+  "b": 20.075,
+  "sozlar": [
+   19.46
+  ]
+ },
+ {
+  "matn": "Leytenantda ikkita yulduz",
+  "a": 20.075,
+  "b": 21.6,
+  "sozlar": [
+   20.075,
+   20.7,
+   21.0
+  ]
+ },
+ {
+  "matn": "katta leytenantda uchta.",
+  "a": 21.6,
+  "b": 22.87,
+  "sozlar": [
+   21.6,
+   21.82,
+   22.431
+  ]
+ },
+ {
+  "matn": "Kapitanda to‘rtta yulduz",
+  "a": 23.075,
+  "b": 24.575,
+  "sozlar": [
+   23.075,
+   23.56,
+   23.98
+  ]
+ },
+ {
+  "matn": "mayorda esa bitta.",
+  "a": 24.575,
+  "b": 25.875,
+  "sozlar": [
+   24.575,
+   25.044,
+   25.34
+  ]
+ },
+ {
+  "matn": "Kim katta?",
+  "a": 25.875,
+  "b": 26.55,
+  "sozlar": [
+   25.96,
+   26.16
+  ]
+ },
+ {
+  "matn": "Mayor!",
+  "a": 26.55,
+  "b": 27.2,
+  "sozlar": [
+   26.55
+  ]
+ },
+ {
+  "matn": "Yulduz kamaydi",
+  "a": 27.2,
+  "b": 28.1,
+  "sozlar": [
+   27.2,
+   27.46
+  ]
+ },
+ {
+  "matn": "lekin unvon oshdi.",
+  "a": 28.1,
+  "b": 29.325,
+  "sozlar": [
+   28.1,
+   28.44,
+   28.86
+  ]
+ },
+ {
+  "matn": "Endi uzun chiziqlar",
+  "a": 29.325,
+  "b": 30.65,
+  "sozlar": [
+   29.38,
+   29.9,
+   30.233
+  ]
+ },
+ {
+  "matn": "boshlanadi",
+  "a": 30.65,
+  "b": 31.35,
+  "sozlar": [
+   30.74
+  ]
+ },
+ {
+  "matn": "mayorda ikkita uzun",
+  "a": 31.35,
+  "b": 32.3,
+  "sozlar": [
+   31.35,
+   31.82,
+   32.12
+  ]
+ },
+ {
+  "matn": "chiziq va bitta",
+  "a": 32.3,
+  "b": 33.425,
+  "sozlar": [
+   32.437,
+   32.86,
+   32.98
+  ]
+ },
+ {
+  "matn": "yulduz.",
+  "a": 33.425,
+  "b": 33.943,
+  "sozlar": [
+   33.425
+  ]
+ },
+ {
+  "matn": "Podpolkovnikda ikkita",
+  "a": 34.25,
+  "b": 35.3,
+  "sozlar": [
+   34.25,
+   35.02
+  ]
+ },
+ {
+  "matn": "yulduz",
+  "a": 35.3,
+  "b": 35.9,
+  "sozlar": [
+   35.3
+  ]
+ },
+ {
+  "matn": "polkovnikda uchta.",
+  "a": 35.9,
+  "b": 37.1,
+  "sozlar": [
+   35.9,
+   36.451
+  ]
+ },
+ {
+  "matn": "Eng tepada generallar.",
+  "a": 37.1,
+  "b": 39.075,
+  "sozlar": [
+   37.12,
+   37.52,
+   38.1
+  ]
+ },
+ {
+  "matn": "Ularning pagoni tillarang",
+  "a": 39.075,
+  "b": 40.48,
+  "sozlar": [
+   39.075,
+   39.36,
+   39.94
+  ]
+ },
+ {
+  "matn": "va naqshli.",
+  "a": 40.48,
+  "b": 41.35,
+  "sozlar": [
+   40.48,
+   40.64
+  ]
+ },
+ {
+  "matn": "General-mayorda bitta",
+  "a": 41.35,
+  "b": 42.75,
+  "sozlar": [
+   41.35,
+   42.42
+  ]
+ },
+ {
+  "matn": "yulduz",
+  "a": 42.75,
+  "b": 43.3,
+  "sozlar": [
+   42.75
+  ]
+ },
+ {
+  "matn": "general-leytenantda ikkita",
+  "a": 43.3,
+  "b": 44.75,
+  "sozlar": [
+   43.3,
+   44.4
+  ]
+ },
+ {
+  "matn": "general-polkovnikda uchta.",
+  "a": 44.75,
+  "b": 46.65,
+  "sozlar": [
+   44.86,
+   46.073
+  ]
+ },
+ {
+  "matn": "Endi yelkasiga qarang",
+  "a": 46.65,
+  "b": 48.3,
+  "sozlar": [
+   46.74,
+   47.24,
+   47.9
+  ]
+ },
+ {
+  "matn": "faqat uzoq tikilib",
+  "a": 48.3,
+  "b": 49.1,
+  "sozlar": [
+   48.3,
+   48.46,
+   48.86
+  ]
+ },
+ {
+  "matn": "qolmang!",
+  "a": 49.1,
+  "b": 49.525,
+  "sozlar": [
+   49.2
+  ]
+ },
+ {
+  "matn": "Obuna bo‘ling.",
+  "a": 49.525,
+  "b": 50.37,
+  "sozlar": [
+   49.58,
+   49.87
+  ]
+ }
+]
