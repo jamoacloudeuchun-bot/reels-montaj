@@ -53,3 +53,4 @@
 
 ## Loyiha uslublari
 - SmartUzbek videolari: tasdiqlangan uslub va ish tartibi — `uslublar/smartuzbek/USLUB.md` (har yangi SmartUzbek videosida shunga amal qil).
+- Obloshka (har doim, hamma loyihada): uslub va joylashuv o'zgarmaydi, faqat rasm va yozuv — `uslublar/oblojka/USLUB.md`, skript `uslublar/oblojka/oblojka.py`.
