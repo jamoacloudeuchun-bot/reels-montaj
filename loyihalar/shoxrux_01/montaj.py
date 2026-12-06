@@ -386,7 +386,7 @@ if __name__ == "__main__":
                               "-profile:v", "high", "-level", "5.2", "-color_primaries", "bt709",
                               "-color_trc", "bt709", "-colorspace", "bt709",
                               "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart",
-                              "natija/shoxrux_01_4k60.mp4"], stdin=subprocess.PIPE)
+                              "natija/shoxrux_01_4k60_v2.mp4"], stdin=subprocess.PIPE)
         for i in range(n):
             p.stdin.write(kadr(i / FPS).tobytes())
             if i % 300 == 0:
