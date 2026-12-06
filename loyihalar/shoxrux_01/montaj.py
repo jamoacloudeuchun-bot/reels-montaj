@@ -220,22 +220,18 @@ def _karta_maska(w, h, r):
 
 
 def zakadr(im, t):
-    """Zakadr: video 55% qoraytiriladi, rasm safe zona ichidagi kartada (yumaloq burchak, oq hoshiya),
-    kirish: pastdan 60 px ko'tarilib + 92->100% zoom (0.35 s); ichida Ken Burns (100->107%); chiqish 0.25 s."""
+    """Zakadr — to'liq ekran (9:16, cover): kirish 0.2 s (112% -> 100% zoom + fade), ichida Ken Burns 100 -> 106%,
+    chiqish 0.2 s. Kichik manba rasmlar uchun yengil keskinlashtirish (UnsharpMask)."""
+    from PIL import ImageFilter
     for z in CFG["zakadr"]:
         t0, t1 = z["t"], z["t"] + z["dur"]
         if not (t0 <= t < t1):
             continue
-        kir = _ease((t - t0) / 0.35)
-        a = kir * min(1.0, (t1 - t) / 0.25)
-        q = Image.new("RGBA", im.size, (0, 0, 0, int(140 * a)))
-        im.alpha_composite(q)
-        x0, y0, x1, y1 = [v * 2 for v in KARTA]
-        kw, kh = x1 - x0, y1 - y0
         r = _rasm(z["rasm"], tuple(z["kesish"]) if z.get("kesish") else None)
         u = (t - t0) / z["dur"]
-        m = 1.0 + 0.07 * u
-        asp = kw / kh
+        kir = _ease((t - t0) / 0.2)
+        m = (1.12 - 0.12 * kir) * (1 + 0.06 * u)
+        asp = OUT_W / OUT_H
         if r.width / r.height > asp:
             ch = r.height / m
             cw = ch * asp
@@ -245,18 +241,34 @@ def zakadr(im, t):
         fx, fy = z.get("fokus", (0.5, 0.5))
         cx = min(max(r.width * fx, cw / 2), r.width - cw / 2)
         cy = min(max(r.height * fy, ch / 2), r.height - ch / 2)
-        sc = 0.92 + 0.08 * kir
-        w2, h2 = int(kw * sc), int(kh * sc)
-        k = r.resize((w2, h2), Image.LANCZOS, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)).convert("RGBA")
-        k.putalpha(_karta_maska(w2, h2, 28))
-        hoshiya = Image.new("RGBA", (w2, h2), (0, 0, 0, 0))
-        ImageDraw.Draw(hoshiya).rounded_rectangle((0, 0, w2 - 1, h2 - 1), radius=28, outline=(255, 255, 255, 230),
-                                                  width=5)
-        k.alpha_composite(hoshiya)
+        k = r.resize((OUT_W, OUT_H), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        k = k.filter(ImageFilter.UnsharpMask(radius=3, percent=70, threshold=2)).convert("RGBA")
+        a = kir * min(1.0, (t1 - t) / 0.2)
         if a < 0.999:
-            k.putalpha(k.getchannel("A").point(lambda v: int(v * a)))
-        dy = (1 - kir) * 60 * 2
-        im.alpha_composite(k, (int((x0 + x1) / 2 - w2 / 2), int((y0 + y1) / 2 - h2 / 2 + dy)))
+            k.putalpha(int(255 * a))
+        im.alpha_composite(k)
+        return True
+    return False
+
+
+def chizma_sahna(im, t):
+    """'Chidamlilik' qismidagi to'liq ekranli chizma sahnalar (chizma.py)."""
+    import chizma
+    for c in CFG.get("chizma", []):
+        t0, t1 = c["t0"], c["t1"]
+        if not (t0 <= t < t1):
+            continue
+        s = chizma.sahna(c["tur"], t, t0, tuple(c["vaqtlar"]))
+        kir = _ease((t - t0) / 0.22)
+        a = kir * min(1.0, (t1 - t) / 0.22)
+        m = 1.06 - 0.06 * kir
+        if abs(m - 1) > 1e-3:
+            w2, h2 = round(OUT_W * m), round(OUT_H * m)
+            s = s.resize((w2, h2), Image.BICUBIC).crop(((w2 - OUT_W) // 2, (h2 - OUT_H) // 2,
+                                                        (w2 - OUT_W) // 2 + OUT_W, (h2 - OUT_H) // 2 + OUT_H))
+        if a < 0.999:
+            s.putalpha(int(255 * a))
+        im.alpha_composite(s)
         return True
     return False
 
@@ -337,6 +349,7 @@ def subtitr(im, t):
 def kadr(t):
     im = kamera_kadr(t)
     zakadr(im, t)
+    chizma_sahna(im, t)
     subtitr(im, t)
     jad, L = reja()
     if t < 0.2:
