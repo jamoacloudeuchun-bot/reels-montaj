@@ -230,7 +230,7 @@ def zakadr(im, t):
         r = _rasm(z["rasm"], tuple(z["kesish"]) if z.get("kesish") else None)
         u = (t - t0) / z["dur"]
         kir = _ease((t - t0) / 0.2)
-        m = (1.12 - 0.12 * kir) * (1 + 0.06 * u)
+        m = (1.12 - 0.12 * kir) * (1 + 0.06 * u) * z.get("zoom", 1.0)
         asp = OUT_W / OUT_H
         if r.width / r.height > asp:
             ch = r.height / m

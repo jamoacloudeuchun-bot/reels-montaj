@@ -126,6 +126,21 @@ def ikonka(tur, px):
     return _kichik(im, px)
 
 
+@lru_cache(maxsize=4)
+def varaq(px):
+    """Imtihon varag'i: oq qog'oz, chiziqlar, burchagi bukilgan."""
+    im = _kanvas(px)
+    d = ImageDraw.Draw(im)
+    n = px * SS
+    d.polygon([(n * 0.22, n * 0.08), (n * 0.66, n * 0.08), (n * 0.80, n * 0.22), (n * 0.80, n * 0.92),
+               (n * 0.22, n * 0.92)], fill=OQ)
+    d.polygon([(n * 0.66, n * 0.08), (n * 0.66, n * 0.22), (n * 0.80, n * 0.22)], fill=(200, 200, 205, 255))
+    for i in range(6):
+        y = n * (0.32 + i * 0.09)
+        d.line((n * 0.30, y, n * (0.72 if i % 2 else 0.62), y), fill=KUL, width=int(n * 0.025))
+    return _kichik(im, px)
+
+
 def nishon(im, u_kel, t):
     """Nishon (doiralar) + strelka: u_kel 0..1 — strelka chapdan uchib keladi, 1 da markazga uriladi."""
     cx, cy = 540 * S, 760 * S
@@ -197,6 +212,19 @@ def sahna(tur, t, t0, vaqtlar):
         for (ik, tv), y in zip(zip(("oila", "uylar", "dostlar"), vaqtlar), (480, 820, 1160)):
             if t >= tv:
                 qoy(im, ikonka(ik, 400 * S), 540, y, pop((t - tv) / 0.3))
+    elif tur == "oqibat":
+        # imtihon varag'i (26.1) -> "o'ta olmasa" qizil X (28.5) -> ota-ona (30.6)
+        if t >= vaqtlar[0]:
+            qoy(im, varaq(400 * S), 540, 600, pop((t - vaqtlar[0]) / 0.3))
+        if t >= vaqtlar[1]:
+            k = min(1.0, (t - vaqtlar[1]) / 0.25)
+            d = ImageDraw.Draw(im)
+            q = 150 * S * k
+            cx, cy = 540 * S, 600 * S
+            d.line((cx - q, cy - q, cx + q, cy + q), fill=QIZIL, width=26 * S)
+            d.line((cx + q, cy - q, cx - q, cy + q), fill=QIZIL, width=26 * S)
+        if t >= vaqtlar[2]:
+            qoy(im, ikonka("oila", 400 * S), 540, 1080, pop((t - vaqtlar[2]) / 0.3))
     elif tur == "batareya":
         batareya(im, (t - vaqtlar[0]) / max(0.1, vaqtlar[1] - vaqtlar[0]), t)
     return im
