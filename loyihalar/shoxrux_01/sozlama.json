@@ -1,0 +1,69 @@
+{
+ "musiqa_boshi_s": 3.0,
+ "musiqa_lufs": -31,
+ "olib_tashla": {
+  "v3": [
+   [
+    0.0,
+    0.6
+   ]
+  ]
+ },
+ "sfx": [
+  [
+   5.15,
+   "whoosh_1797",
+   -13
+  ],
+  [
+   14.0,
+   "whoosh_1797",
+   -14
+  ],
+  [
+   18.25,
+   "whoosh_1798",
+   -11
+  ],
+  [
+   22.2,
+   "whoosh_1798",
+   -11
+  ]
+ ],
+ "zakadr": [
+  {
+   "rasm": "asl/r_turnik1.jpg",
+   "t": 5.2,
+   "dur": 2.4,
+   "fokus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "rasm": "asl/r_turnik2.jpg",
+   "t": 12.95,
+   "dur": 1.1,
+   "fokus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "rasm": "asl/r_yugurish.jpg",
+   "t": 14.05,
+   "dur": 2.4,
+   "fokus": [
+    0.5,
+    0.5
+   ],
+   "kesish": [
+    0,
+    0,
+    1,
+    0.88
+   ]
+  }
+ ]
+}
