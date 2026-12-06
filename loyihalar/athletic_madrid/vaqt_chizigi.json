@@ -1,0 +1,120 @@
+{
+ "izoh": "Athletic 1:1 Real Madrid; SFX faqat grafikaga.",
+ "hodisalar": [
+  {
+   "t": 0.1,
+   "grafika": "sxema",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 2.14,
+   "grafika": "o'yinchi o'chadi",
+   "sfx": "hit_2"
+  },
+  {
+   "t": 3.62,
+   "grafika": "tablo 1:1",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 5.65,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 5.7,
+   "grafika": "VAR monitor",
+   "sfx": "pop_4"
+  },
+  {
+   "t": 10.9,
+   "grafika": "kartochka ag'darilishi",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 11.25,
+   "grafika": "qizil",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 14.3,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 17.56,
+   "grafika": "burchak",
+   "sfx": "pop_1"
+  },
+  {
+   "t": 18.16,
+   "grafika": "uzatma",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 19.26,
+   "grafika": "gol",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 20.05,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 20.1,
+   "grafika": "skameyka",
+   "sfx": "pop_2"
+  },
+  {
+   "t": 24.42,
+   "grafika": "xarita RMA",
+   "sfx": "pop_3"
+  },
+  {
+   "t": 28.0,
+   "grafika": "xarita ATH",
+   "sfx": "pop_5"
+  },
+  {
+   "t": 29.05,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 31.18,
+   "grafika": "zarba",
+   "sfx": "whoosh_1797"
+  },
+  {
+   "t": 31.63,
+   "grafika": "gol",
+   "sfx": "hit_3"
+  },
+  {
+   "t": 32.55,
+   "grafika": "zarba",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 33.0,
+   "grafika": "qo'lqop",
+   "sfx": "hit_1"
+  },
+  {
+   "t": 35.05,
+   "grafika": "o'tish",
+   "sfx": "whoosh_1798"
+  },
+  {
+   "t": 37.04,
+   "grafika": "-8",
+   "sfx": "pop_6"
+  },
+  {
+   "t": 38.6,
+   "grafika": "savol",
+   "sfx": "pop_4"
+  }
+ ]
+}

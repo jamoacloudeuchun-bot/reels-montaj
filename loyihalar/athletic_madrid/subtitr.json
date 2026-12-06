@@ -1,0 +1,359 @@
+[
+ {
+  "matn": "33-daqiqa va Real",
+  "a": 0.05,
+  "b": 1.78,
+  "sozlar": [
+   0.05,
+   1.2,
+   1.52
+  ]
+ },
+ {
+  "matn": "Madrid 10 kishi",
+  "a": 1.78,
+  "b": 2.875,
+  "sozlar": [
+   1.78,
+   2.14,
+   2.6
+  ]
+ },
+ {
+  "matn": "bilan qoldi!",
+  "a": 2.875,
+  "b": 3.725,
+  "sozlar": [
+   3.04,
+   3.24
+  ]
+ },
+ {
+  "matn": "Athletic bilan 1:1.",
+  "a": 3.725,
+  "b": 5.0,
+  "sozlar": [
+   3.725,
+   4.14,
+   4.515
+  ]
+ },
+ {
+  "matn": "Kim xato qildi?",
+  "a": 5.0,
+  "b": 5.525,
+  "sozlar": [
+   5.0,
+   5.06,
+   5.32
+  ]
+ },
+ {
+  "matn": "Birinchi xato",
+  "a": 5.525,
+  "b": 6.5,
+  "sozlar": [
+   5.71,
+   6.3
+  ]
+ },
+ {
+  "matn": "Chuameni.",
+  "a": 6.5,
+  "b": 7.298,
+  "sozlar": [
+   6.6
+  ]
+ },
+ {
+  "matn": "Avval sariq kartochka",
+  "a": 7.575,
+  "b": 8.675,
+  "sozlar": [
+   7.575,
+   7.86,
+   8.2
+  ]
+ },
+ {
+  "matn": "VAR tekshiruvidan keyin",
+  "a": 8.675,
+  "b": 9.975,
+  "sozlar": [
+   8.76,
+   9.12,
+   9.84
+  ]
+ },
+ {
+  "matn": "esa to‘g‘ridan-to‘g‘ri",
+  "a": 9.975,
+  "b": 11.175,
+  "sozlar": [
+   10.057,
+   10.36
+  ]
+ },
+ {
+  "matn": "qizil.",
+  "a": 11.175,
+  "b": 11.875,
+  "sozlar": [
+   11.32
+  ]
+ },
+ {
+  "matn": "Raqibning to‘pig‘iga",
+  "a": 11.875,
+  "b": 12.825,
+  "sozlar": [
+   11.88,
+   12.52
+  ]
+ },
+ {
+  "matn": "shipovka bilan kirdi.",
+  "a": 12.825,
+  "b": 14.15,
+  "sozlar": [
+   13.04,
+   13.78,
+   14.02
+  ]
+ },
+ {
+  "matn": "Ikkinchi xato",
+  "a": 14.15,
+  "b": 15.175,
+  "sozlar": [
+   14.333,
+   14.94
+  ]
+ },
+ {
+  "matn": "standart holat.",
+  "a": 15.175,
+  "b": 16.275,
+  "sozlar": [
+   15.28,
+   15.8
+  ]
+ },
+ {
+  "matn": "Burchakdan keyingi uzatmada",
+  "a": 16.275,
+  "b": 17.75,
+  "sozlar": [
+   16.36,
+   17.0,
+   17.36
+  ]
+ },
+ {
+  "matn": "Laporte bosh bilan",
+  "a": 17.75,
+  "b": 19.4,
+  "sozlar": [
+   17.96,
+   18.66,
+   19.14
+  ]
+ },
+ {
+  "matn": "hisobni ochdi.",
+  "a": 19.4,
+  "b": 20.05,
+  "sozlar": [
+   19.4,
+   19.747
+  ]
+ },
+ {
+  "matn": "Uchinchi xato",
+  "a": 20.05,
+  "b": 20.875,
+  "sozlar": [
+   20.19,
+   20.64
+  ]
+ },
+ {
+  "matn": "hujum.",
+  "a": 20.875,
+  "b": 21.6,
+  "sozlar": [
+   20.96
+  ]
+ },
+ {
+  "matn": "Mbappe zaxirada boshladi.",
+  "a": 21.6,
+  "b": 23.175,
+  "sozlar": [
+   21.6,
+   22.04,
+   22.54
+  ]
+ },
+ {
+  "matn": "Madrid butun o‘yinda",
+  "a": 23.175,
+  "b": 24.3,
+  "sozlar": [
+   23.175,
+   23.6,
+   24.2
+  ]
+ },
+ {
+  "matn": "9 ta zarba",
+  "a": 24.3,
+  "b": 25.625,
+  "sozlar": [
+   24.52,
+   24.913,
+   25.1
+  ]
+ },
+ {
+  "matn": "berdi darvozaga atigi uchta.",
+  "a": 25.625,
+  "b": 27.307,
+  "sozlar": [
+   25.625,
+   25.76,
+   26.32,
+   26.88
+  ]
+ },
+ {
+  "matn": "Athletic esa 18",
+  "a": 27.575,
+  "b": 28.6,
+  "sozlar": [
+   27.575,
+   27.908,
+   28.1
+  ]
+ },
+ {
+  "matn": "ta. Qutqarganlar ham bor",
+  "a": 29.0,
+  "b": 30.6,
+  "sozlar": [
+   29.0,
+   29.16,
+   30.04,
+   30.22
+  ]
+ },
+ {
+  "matn": "Xeysen burchakdan hisobni",
+  "a": 30.6,
+  "b": 32.05,
+  "sozlar": [
+   30.6,
+   31.02,
+   31.7
+  ]
+ },
+ {
+  "matn": "tengladi",
+  "a": 32.05,
+  "b": 32.425,
+  "sozlar": [
+   32.05
+  ]
+ },
+ {
+  "matn": "Kurtua esa bir",
+  "a": 32.425,
+  "b": 33.46,
+  "sozlar": [
+   32.48,
+   32.947,
+   33.18
+  ]
+ },
+ {
+  "matn": "necha bor jamoani",
+  "a": 33.46,
+  "b": 34.42,
+  "sozlar": [
+   33.46,
+   33.891,
+   33.98
+  ]
+ },
+ {
+  "matn": "saqlab qoldi.",
+  "a": 34.42,
+  "b": 35.1,
+  "sozlar": [
+   34.42,
+   34.82
+  ]
+ },
+ {
+  "matn": "Natija",
+  "a": 35.1,
+  "b": 35.975,
+  "sozlar": [
+   35.16
+  ]
+ },
+ {
+  "matn": "Madrid Barselonadan 8",
+  "a": 35.975,
+  "b": 37.178,
+  "sozlar": [
+   35.975,
+   36.14,
+   37.04
+  ]
+ },
+ {
+  "matn": "ochko ortda.",
+  "a": 37.178,
+  "b": 38.275,
+  "sozlar": [
+   37.178,
+   37.87
+  ]
+ },
+ {
+  "matn": "Sizningcha",
+  "a": 38.275,
+  "b": 39.0,
+  "sozlar": [
+   38.36
+  ]
+ },
+ {
+  "matn": "eng katta xato",
+  "a": 39.0,
+  "b": 39.975,
+  "sozlar": [
+   39.0,
+   39.34,
+   39.76
+  ]
+ },
+ {
+  "matn": "kimniki?",
+  "a": 39.975,
+  "b": 40.35,
+  "sozlar": [
+   39.975
+  ]
+ },
+ {
+  "matn": "Izohda yozing!",
+  "a": 40.35,
+  "b": 41.312,
+  "sozlar": [
+   40.35,
+   40.82
+  ]
+ }
+]
