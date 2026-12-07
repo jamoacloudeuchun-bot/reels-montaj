@@ -98,8 +98,28 @@ def lenta(d, cx, cy, w, h, rang=QIZIL):
 
 
 
+RAMKA = True   # 2026-12-07: matn ramka ichida (foydalanuvchi so'rovi)
+
+
+def ramka(im):
+    """To'q yarim shaffof panel + oq ingichka hoshiya + sariq burchaklar; ogohlantirish uchburchagi yuqori chiziq ustida."""
+    lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    box = (70, CY - 260, W - 70, CY + 250)
+    d.rounded_rectangle(box, radius=34, fill=(6, 8, 14, 150))
+    d.rounded_rectangle(box, radius=34, outline=(255, 255, 255, 235), width=6)
+    x0, y0, x1, y1 = box
+    L, q = 90, 14
+    for cx, cy, sx, sy in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
+        d.line((cx + sx * 20, cy, cx + sx * L, cy), fill=(250, 205, 30, 255), width=q)
+        d.line((cx, cy + sy * 20, cx, cy + sy * L), fill=(250, 205, 30, 255), width=q)
+    im.alpha_composite(lay)
+
+
 def yasa(yol, q1, q2, q3, chiq):
     im = tayyor(yol)
+    if RAMKA:
+        ramka(im)
     d = ImageDraw.Draw(im)
     cx, ty = W / 2, CY - 300
     d.polygon([(cx, ty - 70), (cx + 78, ty + 62), (cx - 78, ty + 62)], fill=QIZIL + (255,),
