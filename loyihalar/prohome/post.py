@@ -410,7 +410,7 @@ def samolyot_real(L):
     return lay.resize((int(L), int(L * 0.9)), Image.LANCZOS)
 
 
-def umra_foto(w, h, manba, kesim):
+def umra_foto(w, h, manba, kesim, samolyot=True):
     """Kunduzgi Ka'ba surati + ko'tarilayotgan samolyot va iz."""
     pw, ph = P(w), P(h)
     f = Image.open(manba).convert('RGB').crop(kesim).resize((pw, ph), Image.LANCZOS).convert('RGBA')
@@ -424,6 +424,8 @@ def umra_foto(w, h, manba, kesim):
         x, y = px - math.cos(a) * t, py - math.sin(a) * t
         r = P(1.3) + k * P(0.012)
         di.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, int(90 * (1 - k / N))))
+    if not samolyot:
+        return f
     f.alpha_composite(iz.filter(ImageFilter.GaussianBlur(P(1))))
     sm = samolyot_real(P(108)).rotate(14, resample=Image.BICUBIC, expand=True)
     f.alpha_composite(sm, (int(px - sm.size[0] * 0.45), int(py - sm.size[1] * 0.5)))
