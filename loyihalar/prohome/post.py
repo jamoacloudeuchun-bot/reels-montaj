@@ -431,100 +431,146 @@ def umra_foto(w, h, manba, kesim):
 
 
 # ---------------------------------------------------------------- yig'ish
+def oltin_matn(img, xy, s, f, anchor='mm', c1=(255, 236, 140), c2=(214, 150, 20)):
+    """Matnni vertikal oltin gradient bilan yozish."""
+    m = Image.new('L', img.size, 0)
+    ImageDraw.Draw(m).text((P(xy[0]), P(xy[1])), s, font=f, fill=255, anchor=anchor)
+    bb = m.getbbox()
+    if not bb:
+        return
+    g = gradient(bb[2] - bb[0], bb[3] - bb[1], c1, c2)
+    quy(img, g, m.crop(bb), (bb[0], bb[1]))
+
+
+def podium(img, x0, x1, top, bottom, chuq=26, yorqin=False):
+    """3D shohsupa pog'onasi: oltin ust yuza, zumrad old yuza, oltin qirralar."""
+    # ust yuza (perspektiv)
+    ust = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(ust).polygon([(P(x0), P(top)), (P(x1), P(top)), (P(x1 - 14), P(top - chuq)), (P(x0 + 14), P(top - chuq))],
+                                fill=(255, 224, 120, 255) if yorqin else (240, 200, 90, 255))
+    img.alpha_composite(ust)
+    c1, c2 = ((30, 130, 72), (8, 58, 30)) if yorqin else ((22, 104, 58), (6, 46, 24))
+    g = gradient(P(x1 - x0), P(bottom - top), c1, c2)
+    quy(img, g, Image.new('L', g.size, 255), (P(x0), P(top)))
+    d = ImageDraw.Draw(img)
+    d.rectangle((P(x0), P(top), P(x1), P(top + 6)), fill=(255, 210, 80))
+    d.line([(P(x0), P(top)), (P(x0), P(bottom))], fill=(200, 150, 40), width=P(2))
+    d.line([(P(x1), P(top)), (P(x1), P(bottom))], fill=(200, 150, 40), width=P(2))
+    # old yuzadagi yaltiroq
+    hl = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(hl).polygon([(P(x0 + (x1 - x0) * 0.55), P(top + 6)), (P(x0 + (x1 - x0) * 0.75), P(top + 6)),
+                                (P(x0 + (x1 - x0) * 0.45), P(bottom)), (P(x0 + (x1 - x0) * 0.25), P(bottom))],
+                               fill=(255, 255, 255, 14))
+    img.alpha_composite(hl)
+
+
+def projektor(img, x_top, x_bot, w_bot, y_bot):
+    """Tepadan tushayotgan yumshoq yorug'lik nuri."""
+    nur = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(nur).polygon([(P(x_top - 12), 0), (P(x_top + 12), 0), (P(x_bot + w_bot / 2), P(y_bot)),
+                                 (P(x_bot - w_bot / 2), P(y_bot))], fill=(255, 245, 200, 30))
+    img.alpha_composite(nur.filter(ImageFilter.GaussianBlur(P(14))))
+
+
 def main():
     img = fon()
-    konfetti(img, 90, zona=[(150, 140, 930, 300), (40, 310, 1040, 1225)])
+    konfetti(img, 110, zona=[(150, 130, 930, 300), (40, 330, 1040, 1225)])
 
     # logo (asl postdan, plitka)
     asl = Image.open('asl/post_asl.jpg').convert('RGB')
-    logo = asl.crop((330, 46, 694, 134)).resize((P(364), P(88)), Image.LANCZOS)
+    logo = asl.crop((330, 46, 694, 134)).resize((P(340), P(82)), Image.LANCZOS)
     lm = maska_shakl(logo.size, lambda d: d.rounded_rectangle((0, 0, logo.size[0] - 1, logo.size[1] - 1), P(20), fill=255))
-    img.paste(logo, (P(540) - logo.size[0] // 2, P(28)), lm)
+    img.paste(logo, (P(540) - logo.size[0] // 2, P(26)), lm)
 
     d = ImageDraw.Draw(img)
-    matn(d, (540, 152), "DO'STINGIZNI TAKLIF QILING", font(32, 800), SARIQ)
-    matn(d, (540, 210), "SOVG'ALARNI", font(70, 900), OQ)
-    matn(d, (540, 284), "YUTIB OLING!", font(70, 900), SARIQ)
+    matn(d, (540, 146), "DO'STINGIZNI TAKLIF QILING", font(32, 800), SARIQ)
+    matn(d, (540, 204), "SOVG'ALARNI", font(70, 900), OQ)
+    matn(d, (540, 278), "YUTIB OLING!", font(70, 900), SARIQ)
 
-    # ===== 1. BOSH SOVRIN: iPhone 17 Pro (eng katta)
-    img.alpha_composite(radial(P(W), P(H), P(290), P(500), P(300), (255, 215, 120), 0.75))
-    for x, y, r in ((110, 380, 16), (470, 420, 13), (95, 600, 12), (480, 600, 18)):
-        yulduzcha(img, x, y, r)
-    hal = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    hd = ImageDraw.Draw(hal)
-    hd.ellipse((P(110), P(612), P(470), P(668)), outline=(255, 215, 90, 255), width=P(4))
-    hd.ellipse((P(130), P(620), P(450), P(660)), fill=(255, 220, 120, 70))
-    img.alpha_composite(hal)
+    # yorug'lik: projektorlar va har sovrin orqasidagi nur
+    projektor(img, 540, 540, 420, 840)
+    projektor(img, 90, 210, 320, 910)
+    projektor(img, 990, 870, 320, 965)
+    img.alpha_composite(radial(P(W), P(H), P(540), P(600), P(300), (255, 220, 130), 0.75))
+    img.alpha_composite(radial(P(W), P(H), P(210), P(730), P(210), (255, 220, 130), 0.45))
+    img.alpha_composite(radial(P(W), P(H), P(870), P(820), P(210), (255, 220, 130), 0.45))
+
+    # pog'onalar: 2 (chap) | 1 (o'rta) | 3 (o'ng)
+    BOT = 1128
+    X = [(48, 372), (372, 708), (708, 1032)]
+    TOP = {1: 828, 2: 905, 3: 942}
+    podium(img, *X[0], TOP[2], BOT)
+    podium(img, *X[2], TOP[3], BOT)
+    podium(img, *X[1], TOP[1], BOT, yorqin=True)
+    d = ImageDraw.Draw(img)
+    d.rectangle((P(40), P(BOT), P(1040), P(BOT + 8)), fill=(200, 150, 40))
+
+    # ---- 1: iPhone 17 Pro (markaz, eng baland)
     tel = Image.open('kesh/tel_kesim.png').convert('RGBA')
-    th = P(330)
+    th = P(410)
     tel = tel.resize((int(tel.size[0] * th / tel.size[1]), th), Image.LANCZOS)
-    img.alpha_composite(tel, (P(290) - tel.size[0] // 2, P(318)))
-    teg = Image.new('RGBA', (P(360), P(80)), (0, 0, 0, 0))
-    td = ImageDraw.Draw(teg)
-    td.rounded_rectangle((P(10), P(10), P(350), P(66)), P(12), fill=(225, 30, 45), outline=OQ, width=P(3))
-    td.text((P(180), P(38)), "SIZNIKI BO'LISHI MUMKIN!", font=font(21, 800), fill=OQ, anchor='mm')
-    teg = teg.rotate(5, resample=Image.BICUBIC, expand=True)
-    img.alpha_composite(teg, (P(30), P(318)))
+    img.alpha_composite(tel, (P(540) - tel.size[0] // 2, P(TOP[1] - 26 - 405)))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle((P(560), P(392), P(800), P(440)), P(14), fill=SARIQ)
-    matn(d, (680, 417), "BOSH SOVRIN", font(25, 900), (10, 50, 25))
-    matn(d, (556, 538), "iPhone", font(100, 900), OQ, anchor='ls')
-    matn(d, (556, 640), "17 Pro", font(100, 900), OQ, anchor='ls')
-
-    # ===== 2. UMRA safari
-    uy0, uy1 = 690, 900
-    grad_rrect(img, (37, uy0 - 3, 1043, uy1 + 3), 26, (255, 220, 90), (200, 150, 30))
-    grad_rrect(img, (40, uy0, 1040, uy1), 24, (14, 74, 40), (8, 46, 24))
-    fw = 640
-    src_h = int(1170 * (uy1 - uy0) / fw)
-    mk = umra_foto(fw, uy1 - uy0, 'asl/kaba_kun.png', (0, 1330 - src_h, 1170, 1330))
-    # chap chetini yashil kartaga silliq o'tkazish
-    al = np.array(mk.split()[3], float)
-    ramp = np.clip(np.linspace(0, 1, mk.size[0]) / 0.30, 0, 1)
-    mk.putalpha(Image.fromarray((al * ramp[None, :]).astype(np.uint8)))
-    mm = maska_shakl(mk.size, lambda dd: dd.rounded_rectangle((-P(40), 0, mk.size[0] - 1, mk.size[1] - 1), P(24), fill=255))
-    quy(img, mk, mm, (P(1040 - fw), P(uy0)))
+    d.rounded_rectangle((P(420), P(352), P(660), P(396)), P(22), fill=(225, 30, 45), outline=OQ, width=P(2))
+    matn(d, (540, 374), "BOSH SOVRIN", font(24, 900), OQ)
+    for x, y, r in ((370, 470, 16), (712, 520, 18), (690, 760, 12), (395, 740, 12)):
+        yulduzcha(img, x, y, r)
+    oltin_matn(img, (540, TOP[1] + 82), "1", font(110, 900))
     d = ImageDraw.Draw(img)
-    matn(d, (74, uy0 + 112), "UMRA", font(84, 900), OQ, anchor='ls')
-    matn(d, (78, uy0 + 164), "safari", font(42, 800), SARIQ, anchor='ls')
+    matn(d, (540, TOP[1] + 172), "iPhone", font(50, 900), OQ)
+    matn(d, (540, TOP[1] + 228), "17 Pro", font(50, 900), OQ)
 
-    # ===== 3. 50+ MAISHIY TEXNIKA
-    ty0, ty1 = 925, 1150
-    grad_rrect(img, (37, ty0 - 3, 1043, ty1 + 3), 26, (255, 220, 90), (200, 150, 30))
-    grad_rrect(img, (40, ty0, 1040, ty1), 24, (14, 74, 40), (8, 46, 24))
+    # ---- 2: Umra (chap) — ravoq shaklidagi ramkada Ka'ba surati
+    ax0, ax1, ay0, ay1 = 78, 342, 560, TOP[2] - 30
+    aw, ah = ax1 - ax0, ay1 - ay0
+    src_w = 900
+    src_h = int(src_w * ah / aw)
+    foto = umra_foto(aw, ah, 'asl/kaba_kun.png', (150, 1690 - src_h, 150 + src_w, 1690))
+
+    def ravoq(dd, w, h, ich=0):
+        r = w / 2 - ich
+        dd.ellipse((ich, ich, w - ich, 2 * r + ich), fill=255)
+        dd.rectangle((ich, r + ich, w - ich, h - ich), fill=255)
+    ram = Image.new('RGBA', (P(aw + 16), P(ah + 16)), (0, 0, 0, 0))
+    rm = maska_shakl(ram.size, lambda dd: ravoq(dd, ram.size[0] - 1, ram.size[1] - 1))
+    quy(img, gradient(ram.size[0], ram.size[1], (255, 232, 130), (205, 145, 25)), rm, (P(ax0 - 8), P(ay0 - 8)))
+    fm = maska_shakl(foto.size, lambda dd: ravoq(dd, foto.size[0] - 1, foto.size[1] - 1))
+    quy(img, foto, fm, (P(ax0), P(ay0)))
+    oltin_matn(img, (210, TOP[2] + 74), "2", font(96, 900))
+    d = ImageDraw.Draw(img)
+    matn(d, (210, TOP[2] + 150), "UMRA", font(48, 900), OQ)
+    matn(d, (210, TOP[2] + 194), "safari", font(30, 800), SARIQ)
+
+    # ---- 3: maishiy texnika (o'ng)
     tq = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    tq.alpha_composite(radial(P(W), P(H), P(800), P(1060), P(300), (255, 230, 150), 0.45))
-    pd = ImageDraw.Draw(tq)
-    pd.ellipse((P(570), P(1110), P(1020), P(1150)), fill=(245, 200, 80, 255))
-    televizor(tq, 668, 948, 230, 140)
-    muzlatgich(tq, 590, 942, 110, 196)
-    kir_mashina(tq, 880, 1012, 118, 126)
-    sovga(tq, 735, 1090, 56, 50, (220, 40, 60), egik=-6)
-    sovga(tq, 800, 1098, 44, 42, (120, 60, 200), egik=6)
-    tm = maska_shakl(img.size, lambda dd: dd.rounded_rectangle((P(40), P(ty0), P(1040), P(ty1)), P(24), fill=255))
-    quy(img, tq, tm)
+    televizor(tq, 780, TOP[3] - 205, 200, 122)
+    muzlatgich(tq, 722, TOP[3] - 262, 104, 236)
+    kir_mashina(tq, 900, TOP[3] - 150, 112, 120)
+    sovga(tq, 836, TOP[3] - 52, 48, 44, (220, 40, 60), egik=-6)
+    img.alpha_composite(tq)
+    oltin_matn(img, (870, TOP[3] + 60), "3", font(84, 900))
     d = ImageDraw.Draw(img)
-    matn(d, (70, ty0 + 92), "50+", font(84, 900), SARIQ, anchor='ls')
-    matn(d, (70, ty0 + 146), "MAISHIY TEXNIKA", font(46, 900), OQ, anchor='ls')
-    matn(d, (72, ty0 + 186), "muzlatgich, televizor,", font(22, 700), OQ, anchor='ls')
-    matn(d, (72, ty0 + 212), "kir yuvish mashinasi...", font(22, 700), OQ, anchor='ls')
+    matn(d, (870, TOP[3] + 124), "50+ MAISHIY", font(34, 900), OQ)
+    matn(d, (870, TOP[3] + 162), "TEXNIKA", font(32, 900), SARIQ)
+
+    d = ImageDraw.Draw(img)
+    matn(d, (540, 1160), "muzlatgich, televizor, kir yuvish mashinasi va boshqalar", font(21, 700), OQ)
 
     # --- qadamlar
-    d = ImageDraw.Draw(img)
     for cx, s in ((205, "1. Yuklab oling"), (540, "2. Do'st taklif qiling"), (875, "3. Yutib oling")):
-        f = font(24, 700)
+        f = font(23, 700)
         tw = d.textlength(s, font=f) / S
         q = Image.new('RGBA', img.size, (0, 0, 0, 0))
-        ImageDraw.Draw(q).rounded_rectangle((P(cx - tw / 2 - 18), P(1168), P(cx + tw / 2 + 18), P(1212)), P(12),
-                                            fill=(0, 0, 0, 70), outline=(255, 214, 48, 120), width=P(2))
+        ImageDraw.Draw(q).rounded_rectangle((P(cx - tw / 2 - 18), P(1182), P(cx + tw / 2 + 18), P(1222)), P(12),
+                                            fill=(0, 0, 0, 80), outline=(255, 214, 48, 120), width=P(2))
         img.alpha_composite(q)
         d = ImageDraw.Draw(img)
-        matn(d, (cx, 1190), s, f, OQ)
+        matn(d, (cx, 1202), s, f, OQ)
     # CTA
-    grad_rrect(img, (184, 1232, 896, 1318), 43, (255, 255, 255), (255, 255, 255))
-    grad_rrect(img, (191, 1239, 889, 1311), 37, (60, 220, 120), (20, 170, 80))
+    grad_rrect(img, (184, 1238, 896, 1322), 42, (255, 255, 255), (255, 255, 255))
+    grad_rrect(img, (191, 1245, 889, 1315), 36, (60, 220, 120), (20, 170, 80))
     d = ImageDraw.Draw(img)
-    matn(d, (540, 1276), "BEPUL YUKLAB OLING", font(40, 900), OQ)
+    matn(d, (540, 1281), "BEPUL YUKLAB OLING", font(40, 900), OQ)
 
     out = img.convert('RGB').resize((W, H), Image.LANCZOS)
     out.save('natija/prohome_post.png')
