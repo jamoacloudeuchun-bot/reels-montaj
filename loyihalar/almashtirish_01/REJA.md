@@ -19,11 +19,10 @@ Har biri uchun: yuz rasmi + uzoqdan kiyimi bilan to'liq rasm.
 3. Natijaga "AI bilan yaratilgan" belgisi tavsiya qilinadi.
 
 ## Rasmlar (2026-12-17 keldi)
-- 1 (kepkali) <- `asl/odamlar/1a.png` (yuz+yarim gavda, yashil kaska, jigarrang kurtka), `1b.jpg` (yuz)
+- 1 (kepkali) <- `asl/odamlar/1c.jpg` (TO'LIQ GAVDA, asosiy), `asl/odamlar/1a.png` (yuz+yarim gavda, yashil kaska, jigarrang kurtka), `1b.jpg` (yuz)
 - 2 (yosh yigit) <- `asl/odamlar/2a.jpg` (to'liq gavda, ko'k kurtka, oq do'ppi-shapka), `2b.jpg` (yuz)
 - 3 (to'q ko'k futbolkali) <- `asl/odamlar/3a.jpg` (to'liq gavda, chiziqli ko'ylak, oq shim), `3b.jpg` (yuz)
-Model uchun asosiy referens: `kesh/ref_1.jpg` (1a, pastki izoh paneli kesilgan), `kesh/ref_2.jpg`, `kesh/ref_3.jpg`.
-1-odamning to'liq gavdali rasmi yo'q: oyoq/shim qismini model o'zi to'qiydi.
+Model uchun asosiy referens: `kesh/ref_1.jpg` (1c, izoh paneli kesilgan, tugma inpaint qilingan), `kesh/ref_2.jpg`, `kesh/ref_3.jpg`.
 
 ## Holat
 - api.wavespeed.ai tarmoqqa qo'shildi. API kaliti hali yo'q (foydalanuvchi muhit sozlamalarida qo'shadi).
